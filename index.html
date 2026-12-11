@@ -5,56 +5,204 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Professor Walter Rebouças — História, Educação, Saberes</title>
 <meta name="description" content="Historiador, professor efetivo de História na SEDUC-CE, mestrando no PPGHCE/UECE. Ensino de História, Educação Patrimonial, História Oral e tecnologias na educação." />
+<meta name="theme-color" content="#FDBE45" />
+<link rel="icon" href="/assets/marca/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/assets/marca/apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,800;1,6..12,400&family=Caveat:wght@700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/marca/marca.css" />
 <style>
-:root{--ink:#1f2937;--navy:#9a3412;--paper:#fff7ed;--gold:#f59e0b;--muted:#6b7280}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
-header{background:linear-gradient(135deg,#f59e0b,#ea580c 55%,#b91c1c);color:var(--paper);padding:64px 20px 48px;text-align:center;border-bottom:4px solid var(--gold)}
-header img{width:128px;height:128px;border-radius:50%;object-fit:cover;border:3px solid var(--gold)}
-h1{margin:18px 0 6px;font-size:2.2rem}header p{margin:4px auto;max-width:640px;color:#e5e7eb}
-header .tag{color:var(--gold);font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:.85rem}
-main{max-width:860px;margin:0 auto;padding:40px 20px 64px}
-h2{color:var(--navy);border-bottom:2px solid var(--gold);padding-bottom:6px;margin-top:44px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.card{background:#fff;border:1px solid #fed7aa;border-radius:14px;padding:18px}
-.card h3{margin:0 0 8px;color:var(--navy)}
-a{color:#ea580c}
-.btn{display:inline-block;margin:6px 8px 0 0;padding:10px 18px;border-radius:10px;background:var(--navy);color:var(--paper);text-decoration:none;font-weight:650}
-.btn:hover{outline:2px solid var(--gold)}
-footer{text-align:center;padding:28px 20px;color:var(--muted);font-size:.92rem}
+.topo{padding:14px max(5vw,16px);background:var(--papel)}
+.topo .dentro{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap}
+.topo .marca{margin-right:auto;display:block}
+.topo .marca img{width:230px}
+.topo nav{display:flex;gap:4px;flex-wrap:wrap}
+.topo nav a{color:var(--tinta);text-decoration:none;font:600 15px var(--fonte-titulo);padding:10px 12px;border-radius:var(--raio-pilula)}
+.topo nav a:hover{background:var(--pergaminho)}
+
+.capa{position:relative;overflow:hidden;background:var(--amarelo-sol);padding:0 max(5vw,16px)}
+.capa .dentro{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:24px;align-items:end;min-height:min(76svh,600px)}
+.capa .texto{align-self:center;padding:56px 0;position:relative;z-index:1}
+.capa .chapeu{margin:0;font:700 15px/1.3 var(--fonte-titulo);text-transform:uppercase;letter-spacing:.04em;color:#8f1d0a}
+.capa h1{font-size:clamp(40px,5.6vw,72px);font-weight:800;margin:10px 0 16px}
+.capa .bio{font-size:18px;line-height:1.55;color:#3b2414;max-width:46ch;margin:0 0 10px}
+.capa .nota{font-size:32px;margin:6px 0 22px;transform:rotate(-2deg);transform-origin:left}
+.capa .selos{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.capa .personagem{position:relative;z-index:1}
+.capa .personagem img{width:100%;max-width:420px;filter:drop-shadow(0 14px 0 rgba(170,45,15,.25))}
+
+.secao{position:relative;overflow:hidden;padding:clamp(48px,6vw,80px) max(5vw,16px)}
+.secao h2{font-size:clamp(30px,3.8vw,44px);font-weight:800;margin-bottom:18px;display:flex;align-items:center;gap:14px}
+.secao h2 img{width:52px;height:52px;flex:none}
+.sobre .dentro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px 56px;align-items:start}
+.sobre p{margin:0 0 14px;max-width:68ch}
+.sobre .lado{position:sticky;top:20px}
+.sobre .lado .nota{font-size:28px;margin-top:6px}
+
+.projetos{background:#fff}
+.cartoes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;position:relative;z-index:1}
+.cartao{background:#fff;border:1px solid #f0dcc0;border-radius:var(--raio);overflow:hidden;display:flex;flex-direction:column}
+.cartao .alto{height:120px;position:relative;overflow:hidden}
+.cartao .alto .icone{position:absolute;left:24px;top:30px;width:60px;height:60px;background:#fff;border-radius:18px;padding:9px}
+.cartao .corpo{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.cartao h3{font-size:26px;font-weight:800}
+.cartao p{margin:0}
+.cartao .botoes{margin-top:auto;padding-top:8px}
+
+.producao .dentro{display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center;justify-content:space-between}
+.producao h2{margin:0}
+
+.faixa{position:relative;overflow:hidden;background:var(--vermelho-saberes);color:#fff;padding:0 max(5vw,16px)}
+.faixa .dentro{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:28px;align-items:end;min-height:320px}
+.faixa .personagem img{width:100%;max-width:280px;margin:0 auto}
+.faixa .texto{align-self:center;padding:48px 0;position:relative;z-index:1}
+.faixa h2{font-size:clamp(32px,4.2vw,48px);font-weight:800;color:#fff;margin-bottom:18px}
+
+@media(max-width:860px){
+  .sobre .dentro{grid-template-columns:1fr}
+  .sobre .lado{position:static}
+  .cartoes{grid-template-columns:1fr}
+  .capa .semi-capa{width:96px!important;left:-40px!important;bottom:-56px!important}
+  .faixa .sinais-faixa{display:none}
+}
+@media(max-width:700px){
+  .topo .marca img{width:190px}
+  .topo nav{width:100%;margin-left:-12px}
+  .capa .dentro{grid-template-columns:1fr;min-height:0;gap:0}
+  .capa .texto{padding:36px 0 8px}
+  .capa .personagem img{max-width:260px;margin:0 auto}
+  .capa .grade-capa{left:auto!important;right:8px;top:auto!important;bottom:130px;width:84px!important}
+  .capa .mancha-capa{width:190px!important;right:-100px!important;top:-150px!important}
+  .capa .semi-capa{width:96px!important;left:-40px!important}
+  .faixa .dentro{grid-template-columns:1fr;gap:0;min-height:0}
+  .faixa .texto{padding:40px 0 8px;order:-1}
+  .faixa .personagem img{max-width:220px}
+}
+@media(prefers-reduced-motion:no-preference){
+  .capa .personagem img{animation:sobe .9s cubic-bezier(.2,.8,.2,1) both}
+  @keyframes sobe{from{transform:translateY(40px);opacity:0}}
+}
 </style>
 </head>
 <body>
-<header>
-<img src="https://avatars.githubusercontent.com/u/1755835?v=4" alt="Foto de Walter Ferreira Rebouças" />
-<p class="tag">Historiador • Professor • Pesquisador</p>
-<h1>Walter Ferreira Rebouças</h1>
-<p>Professor efetivo de História na SEDUC-CE e bolsista formador de Ciências Humanas no Foco na Aprendizagem. Mestrando em História, Culturas e Espacialidades no PPGHCE/UECE.</p>
-<p>Defendo a escola pública.</p>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+ <div class="dentro">
+  <a class="marca" href="/"><img src="/assets/marca/logo-assinatura-horizontal.svg" width="464" height="96" alt="Professor Walter Rebouças" /></a>
+  <nav aria-label="Seções">
+   <a href="#sobre">Sobre</a>
+   <a href="#projetos">Projetos</a>
+   <a href="#producao">Produção</a>
+   <a href="#contato">Contato</a>
+  </nav>
+ </div>
 </header>
-<main>
-<h2>Sobre</h2>
-<p>Licenciado em História (2016), com especializações em Ciências Humanas e Sociais Aplicadas, Gestão Escolar e Educacional, Tutoria em Educação a Distância e Direitos Humanos. Atuo no ensino desde 2007 e pesquiso Ensino de História, Educação Patrimonial, História Oral, Espacialidades e tecnologias digitais (realidade virtual, realidade aumentada e inteligência artificial) na educação básica e na formação de professores.</p>
-<p>Em 2025, conquistei o 1º lugar estadual no 3º Prêmio Educador Transformador e, em 2026, fui finalista nacional. Sou editor adjunto da revista <em>História e Culturas</em> e parecerista de periódicos da área.</p>
 
-<h2>Projetos</h2>
-<div class="cards">
-<div class="card"><h3>RCEH</h3><p>Revista Cearense de Estudos Históricos — publicação acadêmica de acesso aberto dedicada à pesquisa histórica.</p><a href="https://walterfr.github.io/RCEH/">Conhecer a revista</a></div>
-<div class="card"><h3>Código aberto</h3><p>Ferramentas e experimentos para educação e leitura acadêmica no meu GitHub.</p><a href="https://github.com/walterfr">Ver repositórios</a></div>
-</div>
+<main id="conteudo">
+<section class="capa" aria-labelledby="titulo">
+ <img class="enfeite mancha-capa" src="/assets/marca/elemento-mancha-b-vermelho.svg" alt="" style="width:min(52vw,640px);right:-14vw;top:-16vw" />
+ <img class="enfeite" src="/assets/marca/elemento-mancha-a-laranja.svg" alt="" style="width:min(34vw,420px);left:-14vw;bottom:-12vw" />
+ <img class="enfeite semi-capa" src="/assets/marca/elemento-padrao-semicirculos.svg" alt="" style="width:132px;left:-50px;bottom:-30px" />
+ <img class="enfeite" src="/assets/marca/elemento-mancha-c-azul.svg" alt="" style="width:min(24vw,300px);right:-9vw;bottom:8%" />
+ <img class="enfeite grade-capa" src="/assets/marca/elemento-grade-bolinhas.svg" alt="" style="width:110px;left:52%;top:7%" />
+ <img class="enfeite" src="/assets/marca/elemento-bolinhas-com-linha-e-pontos.svg" alt="" style="width:200px;right:33%;bottom:4%" />
+ <div class="dentro">
+  <div class="texto">
+   <p class="chapeu">Historiador • Professor • Pesquisador</p>
+   <h1 id="titulo">Walter Ferreira Rebouças</h1>
+   <p class="bio">Professor efetivo de História na SEDUC-CE e bolsista formador de Ciências Humanas no Foco na Aprendizagem. Mestrando em História, Culturas e Espacialidades no PPGHCE/UECE.</p>
+   <p class="nota">Defendo a escola pública.</p>
+   <div class="selos">
+    <span class="pilula">História <span aria-hidden="true">•</span> Educação <span aria-hidden="true">•</span> Saberes</span>
+    <a class="selo" href="https://www.instagram.com/prof.walterfr/">@prof.walterfr</a>
+   </div>
+  </div>
+  <div class="personagem"><img src="/assets/marca/personagem-espelhado.webp" width="760" height="909" alt="Caricatura de Walter Ferreira Rebouças, de óculos e moletom laranja, segurando livros e apontando para cima" /></div>
+ </div>
+</section>
 
-<h2>Produção e perfis acadêmicos</h2>
-<p>
-<a class="btn" href="https://lattes.cnpq.br/0326539875036623">Currículo Lattes</a>
-<a class="btn" href="https://orcid.org/0000-0001-5420-7187">ORCID</a>
-<a class="btn" href="https://www.linkedin.com/in/walterfr/">LinkedIn</a>
-</p>
+<section class="secao sobre" id="sobre" aria-labelledby="t-sobre">
+ <img class="enfeite" src="/assets/marca/elemento-grade-bolinhas.svg" alt="" style="width:110px;right:-20px;top:30px;opacity:.45" />
+ <div class="dentro">
+  <div class="lado">
+   <h2 id="t-sobre"><img src="/assets/marca/icone-mestrado.svg" alt="" />Sobre</h2>
+  </div>
+  <div>
+   <p>Licenciado em História (2016), com especializações em Ciências Humanas e Sociais Aplicadas, Gestão Escolar e Educacional, Tutoria em Educação a Distância e Direitos Humanos. Atuo no ensino desde 2007 e pesquiso Ensino de História, Educação Patrimonial, História Oral, Espacialidades e tecnologias digitais (realidade virtual, realidade aumentada e inteligência artificial) na educação básica e na formação de professores.</p>
+   <p>Em 2025, conquistei o 1º lugar estadual no 3º Prêmio Educador Transformador e, em 2026, fui finalista nacional. Sou editor adjunto da revista <em>História e Culturas</em> e parecerista de periódicos da área.</p>
+  </div>
+ </div>
+</section>
 
-<h2>Contato e redes</h2>
-<p>
-<a class="btn" href="links/">Todos os links</a>
-<a class="btn" href="https://www.instagram.com/prof.walterfr/">Instagram @prof.walterfr</a>
-</p>
+<section class="secao projetos" id="projetos" aria-labelledby="t-projetos">
+ <img class="enfeite" src="/assets/marca/elemento-traco-e-seta.svg" alt="" style="width:200px;right:max(5vw,16px);top:34px" />
+ <div class="dentro">
+  <h2 id="t-projetos"><img src="/assets/marca/icone-dicas.svg" alt="" />Projetos</h2>
+  <div class="cartoes">
+   <article class="cartao">
+    <div class="alto" style="background:var(--amarelo-sol)">
+     <img class="enfeite" src="/assets/marca/elemento-mancha-b-vermelho.svg" alt="" style="width:220px;right:-40px;top:-70px" />
+     <img class="enfeite" src="/assets/marca/elemento-grade-bolinhas.svg" alt="" style="width:90px;right:150px;top:16px" />
+     <img class="icone" src="/assets/marca/icone-aulas.svg" alt="" />
+    </div>
+    <div class="corpo">
+     <h3>RCEH</h3>
+     <p>Revista Cearense de Estudos Históricos — publicação acadêmica de acesso aberto dedicada à pesquisa histórica.</p>
+     <div class="botoes"><a class="btn btn-primario" href="https://walterfr.github.io/RCEH/">Conhecer a revista</a></div>
+    </div>
+   </article>
+   <article class="cartao">
+    <div class="alto" style="background:var(--azul-memoria)">
+     <img class="enfeite" src="/assets/marca/elemento-mancha-a-laranja.svg" alt="" style="width:220px;right:-40px;top:-60px" />
+     <img class="enfeite" src="/assets/marca/elemento-padrao-semicirculos.svg" alt="" style="width:120px;right:170px;top:-10px;filter:brightness(1.35)" />
+     <img class="icone" src="/assets/marca/icone-linha-do-tempo.svg" alt="" />
+    </div>
+    <div class="corpo">
+     <h3>Código aberto</h3>
+     <p>Ferramentas e experimentos para educação e leitura acadêmica no meu GitHub.</p>
+     <div class="botoes"><a class="btn btn-contorno" href="https://github.com/walterfr">Ver repositórios</a></div>
+    </div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="secao producao" id="producao" aria-labelledby="t-producao">
+ <div class="dentro">
+  <h2 id="t-producao"><img src="/assets/marca/icone-voce-sabia.svg" alt="" />Produção e perfis acadêmicos</h2>
+  <div class="botoes">
+   <a class="btn btn-primario" href="https://lattes.cnpq.br/0326539875036623">Currículo Lattes</a>
+   <a class="btn btn-secundario" href="https://orcid.org/0000-0001-5420-7187">ORCID</a>
+   <a class="btn btn-contorno" href="https://www.linkedin.com/in/walterfr/">LinkedIn</a>
+  </div>
+ </div>
+</section>
+
+<section class="faixa" id="contato" aria-labelledby="t-contato">
+ <img class="enfeite" src="/assets/marca/elemento-mancha-a-laranja.svg" alt="" style="width:min(44vw,520px);right:-12vw;top:-14vw" />
+ <img class="enfeite" src="/assets/marca/elemento-grade-bolinhas-clara.svg" alt="" style="width:130px;right:6%;bottom:24px;opacity:.7" />
+ <img class="enfeite sinais-faixa" src="/assets/marca/elemento-sinais-geometricos.svg" alt="" style="width:260px;right:24%;top:10px;opacity:.8" />
+ <div class="dentro">
+  <div class="personagem"><img src="/assets/marca/personagem-corpo.webp" width="560" height="670" alt="" /></div>
+  <div class="texto">
+   <h2 id="t-contato">Contato e redes</h2>
+   <div class="botoes">
+    <a class="btn btn-claro" href="links/">Todos os links</a>
+    <a class="btn btn-secundario" href="https://www.instagram.com/prof.walterfr/">Instagram @prof.walterfr</a>
+   </div>
+  </div>
+ </div>
+</section>
 </main>
-<footer>Walter Ferreira Rebouças • Fortaleza, Ceará</footer>
+
+<footer class="rodape">
+ <div class="dentro">
+  <img class="assinatura" src="/assets/marca/logo-assinatura-horizontal-fundo-escuro.svg" width="464" height="96" alt="Professor Walter Rebouças" />
+  <span class="pilula">História <span aria-hidden="true">•</span> Educação <span aria-hidden="true">•</span> Saberes</span>
+  <p>Walter Ferreira Rebouças • Fortaleza, Ceará</p>
+ </div>
+</footer>
 </body>
 </html>
