@@ -29,6 +29,10 @@
 .capa .bio{font-size:18px;line-height:1.55;color:#3b2414;max-width:46ch;margin:0 0 10px}
 .capa .nota{font-size:32px;margin:6px 0 22px;transform:rotate(-2deg);transform-origin:left}
 .capa .selos{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.capa .btn-prof{margin-top:22px;font-size:18px;padding:16px 26px;gap:12px;box-shadow:0 6px 0 rgba(120,25,8,.35)}
+.capa .btn-prof img{width:30px;height:30px;background:#fff;border-radius:50%;padding:4px}
+.topo nav a.nav-escola{background:var(--vermelho-saberes);color:#fff}
+.topo nav a.nav-escola:hover{background:var(--vermelho-tinta)}
 .capa .personagem{position:relative;z-index:1}
 .capa .personagem img{width:100%;max-width:420px;filter:drop-shadow(0 14px 0 rgba(170,45,15,.25))}
 
@@ -68,7 +72,8 @@
 }
 @media(max-width:700px){
   .topo .marca img{width:190px}
-  .topo nav{width:100%;margin-left:-12px}
+  .topo nav{width:100%;margin-left:-10px;gap:0}
+  .topo nav a{padding:9px 7px;font-size:13px}
   .capa .dentro{grid-template-columns:1fr;min-height:0;gap:0}
   .capa .texto{padding:36px 0 8px}
   .capa .personagem img{max-width:260px;margin:0 auto}
@@ -92,6 +97,7 @@
  <div class="dentro">
   <a class="marca" href="/"><img src="/assets/marca/logo-assinatura-horizontal.svg" width="464" height="96" alt="Professor Walter Rebouças" /></a>
   <nav aria-label="Seções">
+   <a class="nav-escola" href="/prof/">Escola</a>
    <a href="#sobre">Sobre</a>
    <a href="#projetos">Projetos</a>
    <a href="#producao">Produção</a>
@@ -118,6 +124,7 @@
     <span class="pilula">História <span aria-hidden="true">•</span> Educação <span aria-hidden="true">•</span> Saberes</span>
     <a class="selo" href="https://www.instagram.com/prof.walterfr/">@prof.walterfr</a>
    </div>
+   <a class="btn btn-primario btn-prof" href="/prof/"><img src="/assets/marca/icone-formacao.svg" alt="" />Turmas e materiais<span aria-hidden="true">→</span></a>
   </div>
   <div class="personagem"><img src="/assets/marca/personagem-espelhado.webp" width="760" height="909" alt="Caricatura de Walter Ferreira Rebouças, de óculos e moletom laranja, segurando livros e apontando para cima" /></div>
  </div>
