@@ -5,98 +5,80 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Walter Rebouças — links</title>
 <meta name="description" content="Historiador, professor na SEDUC-CE e mestrando. Todos os links de Walter Rebouças em um só lugar." />
-<meta name="theme-color" content="#FDBE45" />
-<link rel="icon" href="/assets/marca/favicon.svg" type="image/svg+xml" />
-<link rel="apple-touch-icon" href="/assets/marca/apple-touch-icon.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,800;1,6..12,400&family=Caveat:wght@700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/assets/marca/marca.css" />
 <style>
-body{background:var(--amarelo-sol);min-height:100svh;position:relative;overflow-x:hidden}
-.fundo{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
-main{position:relative;z-index:1;max-width:580px;margin:0 auto;padding:40px 18px 28px;text-align:center}
-.avatar{width:132px;height:132px;margin:0 auto 14px;border-radius:50%;padding:5px;background:conic-gradient(from 200deg,var(--vermelho-saberes),var(--laranja-moletom),var(--amarelo-sol),var(--azul-memoria),var(--vermelho-saberes))}
-.avatar img{width:100%;height:100%;border-radius:50%;background:var(--papel);border:4px solid var(--amarelo-sol)}
-h1{font-size:clamp(34px,8vw,44px);font-weight:800;margin:0 0 10px}
-.bio{color:#3b2414;font-size:16px;line-height:1.6;margin:0 auto 16px;max-width:46ch}
-.bio strong{font-family:var(--fonte-titulo);font-weight:700;font-size:14px;line-height:1.45;display:block;margin-bottom:6px;color:var(--tinta)}
-.topo-pilulas{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:28px}
-.links{display:flex;flex-direction:column;gap:12px}
-.links a{display:flex;align-items:center;gap:14px;text-align:left;background:#fff;color:var(--tinta);text-decoration:none;border-radius:var(--raio);padding:14px 18px 14px 14px;font:700 16px/1.3 var(--fonte-titulo);box-shadow:0 4px 0 rgba(170,45,15,.18);transition:transform .15s ease,box-shadow .15s ease}
-.links a:hover{transform:translateY(-2px);box-shadow:0 7px 0 rgba(170,45,15,.22)}
-.links a:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
-.links .marcador{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--papel);font:800 15px var(--fonte-titulo);color:var(--vermelho-saberes)}
-.links .marcador img{width:26px;height:26px}
-.links .rotulo{display:flex;flex-direction:column;gap:2px;min-width:0}
-.links small{font:400 14px/1.35 var(--fonte-texto);color:#5a4a3c}
-.links a.lattes{background:var(--vermelho-saberes);color:#fff}
-.links a.rceh{background:var(--azul-acervo);color:#fff}
-.links a.lattes small,.links a.rceh small{color:#fff}
-.links a.lattes .marcador,.links a.rceh .marcador{background:#fff}
-.links a.rceh .marcador{color:var(--azul-acervo)}
-.divisor{font:700 30px/1 var(--fonte-nota);color:var(--vermelho-saberes);margin:18px 0 4px;transform:rotate(-2deg)}
-.rodape-links{margin-top:30px;font-size:14px;color:#3b2414}
-.rodape-links a{color:#8f1d0a;font-weight:800}
-.rodape-links .monograma{width:44px;margin:0 auto 10px}
-@media(max-width:1000px){
-  .fundo .m1{width:300px!important;right:-170px!important;top:-120px!important}
-  .fundo .g2{display:none}
-}
-@media(max-width:600px){
-  .fundo .m1{width:300px!important;right:-170px!important;top:-120px!important}
-  .fundo .m2{width:220px!important;left:-160px!important}
-  .fundo .s1{width:90px!important;left:-60px!important;top:auto!important;bottom:60px}
-  .fundo .m3,.fundo .g2{display:none}
-}
+  :root{
+    --ink:#1f2937; --paper:#fff7ed; --accent:#f59e0b; --muted:#aeb9c2;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; min-height:100vh; background:var(--ink); color:var(--paper);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    display:flex; justify-content:center; padding:48px 20px 40px;
+  }
+  main{width:100%; max-width:520px; text-align:center}
+  .avatar{
+    width:112px; height:112px; border-radius:50%; object-fit:cover;
+    border:3px solid var(--accent); background:var(--paper);
+  }
+  h1{margin:18px 0 6px; font-size:1.9rem; letter-spacing:.2px}
+  .bio{margin:0 auto 8px; max-width:440px; line-height:1.5; color:#e5e7eb}
+  .bio strong{color:#ffffff; font-weight:600}
+  .links{margin-top:30px; display:flex; flex-direction:column; gap:14px}
+  a.btn{
+    display:block; padding:16px 20px; border-radius:14px; text-decoration:none;
+    background:var(--paper); color:var(--ink); font-weight:650; font-size:1.02rem;
+    border:2px solid transparent; transition:transform .12s ease, border-color .12s ease;
+  }
+  a.btn small{display:block; margin-top:3px; font-weight:450; font-size:.86rem; color:#4c5a58}
+  a.btn:hover, a.btn:focus-visible{transform:translateY(-2px); border-color:var(--accent)}
+  a.btn.destaque{background:var(--paper)}
+  a.btn.rceh{background:#b91c1c; color:#f2f0e8; border-color:#f59e0b}
+  a.btn.rceh small{color:#c4ced8}
+  a.btn.lattes{background:#ea580c; color:#ffffff; border-color:#315f86}
+  a.btn.lattes small{color:#d7e5ef}
+  a.btn.orcid{background:var(--paper); color:var(--ink); border-color:transparent}
+  a.btn.orcid small{color:#4c5a58}
+  .divider{margin:8px 0 2px; color:var(--muted); font-size:.78rem; letter-spacing:.14em; text-transform:uppercase}
+  footer{margin-top:36px; font-size:.85rem; color:var(--muted); line-height:1.6}
+  footer a{color:var(--accent); text-decoration:none}
 </style>
 </head>
 <body>
-<a class="pular" href="#links">Pular para os links</a>
-<div class="fundo" aria-hidden="true">
- <img class="enfeite m1" src="/assets/marca/elemento-mancha-b-vermelho.svg" alt="" style="width:520px;right:-200px;top:-180px" />
- <img class="enfeite m2" src="/assets/marca/elemento-mancha-a-laranja.svg" alt="" style="width:420px;left:-220px;top:55%" />
- <img class="enfeite m3" src="/assets/marca/elemento-mancha-c-azul.svg" alt="" style="width:260px;right:-120px;top:68%" />
- <img class="enfeite s1" src="/assets/marca/elemento-padrao-semicirculos.svg" alt="" style="width:130px;left:-40px;top:30%" />
- <img class="enfeite g2" src="/assets/marca/elemento-grade-bolinhas.svg" alt="" style="width:120px;right:9%;top:24%" />
-</div>
 <main>
-  <div class="avatar"><img src="/assets/marca/avatar.webp" width="240" height="240" alt="Caricatura de Walter Rebouças" /></div>
+  <img class="avatar" src="https://avatars.githubusercontent.com/u/1755835?v=4" alt="Foto de Walter Rebouças" />
   <h1>Walter Rebouças</h1>
-  <p class="bio"><strong>Historiador • Professor efetivo na SEDUC-CE • Mestrando no PPGHCE/UECE</strong>
+  <p class="bio"><strong>Historiador • Professor efetivo na SEDUC-CE • Mestrando no PPGHCE/UECE</strong><br />
   1º lugar no Ceará e finalista nacional no 3º Prêmio Educador Transformador.<br />
   Formação de professores • Defendo a escola pública.</p>
-  <div class="topo-pilulas"><span class="pilula">História <span aria-hidden="true">•</span> Educação <span aria-hidden="true">•</span> Saberes</span></div>
 
-  <nav class="links" id="links" aria-label="Links">
-    <a class="lattes" href="https://lattes.cnpq.br/0326539875036623"><span class="marcador"><img src="/assets/marca/icone-mestrado.svg" alt="" /></span><span class="rotulo">Currículo Lattes
-      <small>Produção acadêmica completa</small></span></a>
-    <a href="https://www.instagram.com/prof.walterfr/"><span class="marcador" aria-hidden="true">@</span><span class="rotulo">Instagram @prof.walterfr
-      <small>História, educação e tecnologia</small></span></a>
-    <a class="rceh" href="https://walterfr.github.io/RCEH/"><span class="marcador"><img src="/assets/marca/icone-aulas.svg" alt="" /></span><span class="rotulo">RCEH — Revista Cearense de Estudos Históricos
-      <small>Periódico acadêmico de acesso aberto</small></span></a>
-    <a href="https://www.linkedin.com/in/walterfr/"><span class="marcador" aria-hidden="true">in</span><span class="rotulo">LinkedIn
-      <small>Trajetória profissional</small></span></a>
-    <a href="https://github.com/walterfr"><span class="marcador"><img src="/assets/marca/icone-linha-do-tempo.svg" alt="" /></span><span class="rotulo">GitHub @walterfr
-      <small>Projetos abertos: educação, pesquisa e música</small></span></a>
+  <nav class="links">
+    <a class="btn lattes" href="https://lattes.cnpq.br/0326539875036623">Currículo Lattes
+      <small>Produção acadêmica completa</small></a>
+    <a class="btn" href="https://www.instagram.com/prof.walterfr/">Instagram @prof.walterfr
+      <small>História, educação e tecnologia</small></a>
+    <a class="btn rceh" href="https://walterfr.github.io/RCEH/">RCEH — Revista Cearense de Estudos Históricos
+      <small>Periódico acadêmico de acesso aberto</small></a>
+    <a class="btn" href="https://www.linkedin.com/in/walterfr/">LinkedIn
+      <small>Trajetória profissional</small></a>
+    <a class="btn" href="https://walterfr.com.br/">Site completo
+      <small>walterfr.com.br</small></a>
+    <a class="btn" href="https://github.com/walterfr">GitHub @walterfr
+      <small>Projetos abertos: educação, pesquisa e música</small></a>
 
-    <p class="divisor">Outros links</p>
-    <a href="https://orcid.org/0000-0001-5420-7187"><span class="marcador" aria-hidden="true">iD</span><span class="rotulo">ORCID
-      <small>0000-0001-5420-7187</small></span></a>
-    <a href="https://www.facebook.com/WalterFerreiraReboucas/"><span class="marcador" aria-hidden="true">f</span><span class="rotulo">Facebook — Professor Walter Rebouças
-      <small>Página oficial</small></span></a>
-    <a href="https://www.instagram.com/revistaceh/"><span class="marcador" aria-hidden="true">@</span><span class="rotulo">Instagram @revistaceh
-      <small>Chamadas e novidades da revista</small></span></a>
-    <a href="mailto:walterfr@gmail.com"><span class="marcador"><img src="/assets/marca/icone-conversa.svg" alt="" /></span><span class="rotulo">E-mail
-      <small>walterfr@gmail.com</small></span></a>
-    <a href="https://www.youtube.com/walterfr"><span class="marcador" aria-hidden="true">▶</span><span class="rotulo">YouTube @walterfr
-      <small>Vídeos e produções</small></span></a>
+    <div class="divider">Outros links</div>
+    <a class="btn" href="https://orcid.org/0000-0001-5420-7187">ORCID
+      <small>0000-0001-5420-7187</small></a>
+    <a class="btn" href="https://www.facebook.com/WalterFerreiraReboucas/">Facebook — Professor Walter Rebouças
+      <small>Página oficial</small></a>
+    <a class="btn" href="https://www.instagram.com/revistaceh/">Instagram @revistaceh
+      <small>Chamadas e novidades da revista</small></a>
+    <a class="btn" href="mailto:walterfr@gmail.com">E-mail
+      <small>walterfr@gmail.com</small></a>
+    <a class="btn" href="https://www.youtube.com/walterfr">YouTube @walterfr
+      <small>Vídeos e produções</small></a>
   </nav>
 
-  <footer class="rodape-links">
-    <img class="monograma" src="/assets/marca/logo-monograma-vermelho.svg" width="120" height="120" alt="" />
-    Feito com GitHub Pages • <a href="https://github.com/walterfr/walterfr">código-fonte</a>
-  </footer>
+  <footer>Feito com GitHub Pages • <a href="https://github.com/walterfr/walterfr">código-fonte</a></footer>
 </main>
 </body>
 </html>
