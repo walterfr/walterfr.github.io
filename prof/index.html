@@ -5,30 +5,170 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Prof. Walter Rebouças — Escola</title>
 <meta name="description" content="Materiais e informações escolares do Prof. Walter Ferreira Rebouças, professor de História na SEDUC-CE." />
+<meta name="theme-color" content="#FDBE45" />
+<link rel="icon" href="/assets/marca/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/assets/marca/apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&family=Caveat:wght@700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/marca/marca.css" />
 <style>
-:root{--ink:#1f2937;--navy:#9a3412;--paper:#fff7ed;--gold:#f59e0b;--muted:#6b7280}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
-header{background:linear-gradient(135deg,#f59e0b,#ea580c 55%,#b91c1c);color:var(--paper);padding:56px 20px 40px;text-align:center;border-bottom:4px solid var(--gold)}
-h1{margin:0 0 6px;font-size:2rem}header p{margin:4px auto;max-width:620px;color:#e5e7eb}
-main{max-width:820px;margin:0 auto;padding:36px 20px 60px}
-h2{color:var(--navy);border-bottom:2px solid var(--gold);padding-bottom:6px;margin-top:40px}
-.btn{display:inline-block;margin:6px 8px 0 0;padding:10px 18px;border-radius:10px;background:var(--navy);color:var(--paper);text-decoration:none;font-weight:650}
-footer{text-align:center;padding:24px;color:var(--muted);font-size:.92rem}
+/* cabeçalho em papel claro */
+.topo{padding:14px max(5vw,16px);background:var(--papel)}
+.topo .dentro{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap}
+.topo .marca{margin-right:auto;display:block}
+.topo .marca img{width:230px;height:auto}
+.topo nav{display:flex;gap:6px;flex-wrap:wrap}
+.topo nav a{color:var(--tinta);text-decoration:none;font:600 15px var(--fonte-titulo);padding:10px 14px;border-radius:var(--raio-pilula)}
+.topo nav a:hover{background:var(--pergaminho)}
+
+/* capa amarela com o personagem */
+.capa{position:relative;overflow:hidden;background:var(--amarelo-sol);padding:0 max(5vw,16px)}
+.capa .dentro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:24px;align-items:end;min-height:min(74svh,580px)}
+.capa .texto{align-self:center;padding:56px 0;position:relative;z-index:1}
+.capa h1{font-size:clamp(44px,6.6vw,84px);font-weight:800;color:var(--tinta);margin:8px 0 18px}
+.capa .sub{font-size:19px;line-height:1.5;color:#3b2414;max-width:40ch;margin:0 0 22px}
+.capa .selos{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.capa .personagem{position:relative;z-index:1;align-self:end}
+.capa .personagem img{width:100%;max-width:430px;margin-right:auto;filter:drop-shadow(0 14px 0 rgba(170,45,15,.25))}
+.capa .nota{margin:0;font-size:34px;transform:rotate(-4deg);transform-origin:left}
+
+/* seções */
+.secoes{position:relative;overflow:hidden;padding:clamp(48px,6vw,80px) max(5vw,16px)}
+.secoes .rabisco{width:210px;right:max(5vw,16px);bottom:6px;opacity:.9}
+.secoes{padding-bottom:clamp(80px,9vw,110px)}
+.cartoes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;position:relative;z-index:1}
+.cartao{background:#fff;border:1px solid #f0dcc0;border-radius:var(--raio);overflow:hidden;display:flex;flex-direction:column}
+.cartao .alto{height:120px;position:relative;overflow:hidden}
+.cartao .alto .icone{position:absolute;left:24px;top:30px;width:60px;height:60px;background:#fff;border-radius:18px;padding:9px}
+.cartao .corpo{padding:22px 24px 26px;display:flex;flex-direction:column;gap:12px;flex:1}
+.cartao h2{font-size:clamp(26px,3vw,32px);font-weight:800}
+.cartao p{margin:0}
+.cartao .botoes{margin-top:auto;padding-top:6px}
+
+/* faixa vermelha dos links */
+.faixa{position:relative;overflow:hidden;background:var(--vermelho-saberes);color:#fff;padding:0 max(5vw,16px)}
+.faixa .dentro{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:28px;align-items:end;min-height:340px}
+.faixa .personagem img{width:100%;max-width:290px;margin:0 auto}
+.faixa .texto{align-self:center;padding:48px 0;position:relative;z-index:1}
+.faixa h2{font-size:clamp(34px,4.4vw,52px);font-weight:800;color:#fff;margin-bottom:10px}
+.faixa .nota{color:var(--amarelo-sol);font-size:30px}
+.faixa .avatar{width:96px;height:96px;border-radius:50%;padding:5px;background:conic-gradient(var(--vermelho-tinta),var(--laranja-moletom),var(--amarelo-sol),var(--laranja-moletom),var(--vermelho-tinta));margin-bottom:18px}
+.faixa .avatar img{width:100%;height:100%;border-radius:50%;border:4px solid #fff;background:var(--amarelo-sol)}
+.faixa .botoes{margin-top:18px}
+
+@media(max-width:820px){
+  .cartoes{grid-template-columns:1fr}
+}
+@media(max-width:700px){
+  .topo .marca img{width:190px}
+  .topo nav{width:100%;justify-content:flex-start;margin-left:-14px}
+  .capa .dentro{grid-template-columns:1fr;min-height:0;gap:0}
+  .capa .texto{padding:36px 0 8px}
+  .capa .personagem img{max-width:270px;margin:0 auto}
+  .capa .grade-capa{left:auto!important;right:8px;top:auto!important;bottom:150px;width:90px!important}
+  .capa .semi-capa{width:96px!important;left:-40px!important}
+  .capa .mancha-capa{width:200px!important;right:-110px!important;top:-90px!important}
+  .faixa .dentro{grid-template-columns:1fr;gap:0;min-height:0}
+  .faixa .texto{padding:40px 0 8px;order:-1}
+  .faixa .personagem img{max-width:230px}
+}
+@media(prefers-reduced-motion:no-preference){
+  .capa .personagem img{animation:sobe .9s cubic-bezier(.2,.8,.2,1) both}
+  @keyframes sobe{from{transform:translateY(40px);opacity:0}}
+}
 </style>
 </head>
 <body>
-<header>
-<h1>Prof. Walter Rebouças</h1>
-<p>Professor de História na SEDUC-CE • EEMTI São Francisco de Assis - Bom Jardim - SEFOR 3</p>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+ <div class="dentro">
+  <a class="marca" href="/prof/"><img src="/assets/marca/logo-assinatura-horizontal.svg" width="464" height="96" alt="Professor Walter Rebouças" /></a>
+  <nav aria-label="Seções">
+   <a href="#turmas">Turmas</a>
+   <a href="#materiais">Materiais</a>
+   <a href="#links">Links</a>
+  </nav>
+ </div>
 </header>
-<main>
-<h2>Turmas</h2>
-<p>História nas 1ª, 2ª e 3ª séries, Filosofia e Estudo Orientado.</p>
-<h2>Materiais</h2>
-<p><a class="btn" href="https://drive.google.com/drive/folders/1OqZhGJcSM9odJ5Ff1byrS6pjn-8Tvkzw">Materiais de apoio</a></p>
-<h2>Links</h2>
-<p><a class="btn" href="https://walterfr.github.io/">Site pessoal</a><a class="btn" href="https://www.instagram.com/prof.walterfr/">Instagram @prof.walterfr</a></p>
+
+<main id="conteudo">
+<section class="capa" aria-labelledby="titulo">
+ <img class="enfeite mancha-capa" src="/assets/marca/elemento-mancha-b-vermelho.svg" alt="" style="width:min(52vw,640px);right:-14vw;top:-16vw" />
+ <img class="enfeite" src="/assets/marca/elemento-mancha-a-laranja.svg" alt="" style="width:min(34vw,420px);left:-14vw;bottom:-12vw" />
+ <img class="enfeite" src="/assets/marca/elemento-mancha-c-azul.svg" alt="" style="width:min(24vw,300px);right:-9vw;bottom:8%" />
+ <img class="enfeite semi-capa" src="/assets/marca/elemento-padrao-semicirculos.svg" alt="" style="width:132px;left:-50px;bottom:-30px" />
+ <img class="enfeite grade-capa" src="/assets/marca/elemento-grade-bolinhas.svg" alt="" style="width:120px;left:47%;top:7%" />
+ <img class="enfeite" src="/assets/marca/elemento-bolinhas-com-linha-e-pontos.svg" alt="" style="width:220px;right:34%;bottom:4%" />
+ <div class="dentro">
+  <div class="texto">
+   <p class="nota" aria-hidden="true">olá, turma!</p>
+   <h1 id="titulo">Prof. Walter Rebouças</h1>
+   <p class="sub">Professor de História na SEDUC-CE • EEMTI São Francisco de Assis - Bom Jardim - SEFOR 3</p>
+   <div class="selos">
+    <span class="pilula">História <span aria-hidden="true">•</span> Educação <span aria-hidden="true">•</span> Saberes</span>
+    <a class="selo" href="https://www.instagram.com/prof.walterfr/">@prof.walterfr</a>
+   </div>
+  </div>
+  <div class="personagem"><img src="/assets/marca/personagem-espelhado.webp" width="760" height="909" alt="Caricatura do professor Walter Rebouças, de óculos e moletom laranja, segurando livros e apontando para cima" /></div>
+ </div>
+</section>
+
+<div class="secoes">
+ <img class="enfeite" src="/assets/marca/elemento-mancha-c-azul.svg" alt="" style="width:260px;right:-120px;top:-60px;opacity:.35" />
+ <img class="enfeite" src="/assets/marca/elemento-grade-bolinhas.svg" alt="" style="width:110px;left:-30px;bottom:30px;opacity:.5" />
+ <img class="enfeite rabisco" src="/assets/marca/elemento-traco-e-seta.svg" alt="" />
+ <div class="dentro cartoes">
+  <section class="cartao" id="turmas" aria-labelledby="t-turmas">
+   <div class="alto" style="background:var(--amarelo-sol)">
+    <img class="enfeite" src="/assets/marca/elemento-mancha-b-vermelho.svg" alt="" style="width:220px;right:-40px;top:-70px" />
+    <img class="enfeite" src="/assets/marca/elemento-grade-bolinhas.svg" alt="" style="width:90px;right:150px;top:16px" />
+    <img class="icone" src="/assets/marca/icone-formacao.svg" alt="" />
+   </div>
+   <div class="corpo">
+    <h2 id="t-turmas">Turmas</h2>
+    <p>História nas 1ª, 2ª e 3ª séries, Filosofia e Estudo Orientado.</p>
+   </div>
+  </section>
+  <section class="cartao" id="materiais" aria-labelledby="t-materiais">
+   <div class="alto" style="background:var(--azul-memoria)">
+    <img class="enfeite" src="/assets/marca/elemento-mancha-a-laranja.svg" alt="" style="width:220px;right:-40px;top:-60px" />
+    <img class="enfeite" src="/assets/marca/elemento-padrao-semicirculos.svg" alt="" style="width:120px;right:170px;top:-10px;filter:brightness(1.35)" />
+    <img class="icone" src="/assets/marca/icone-aulas.svg" alt="" />
+   </div>
+   <div class="corpo">
+    <h2 id="t-materiais">Materiais</h2>
+    <div class="botoes"><a class="btn btn-primario" href="https://drive.google.com/drive/folders/1OqZhGJcSM9odJ5Ff1byrS6pjn-8Tvkzw">Materiais de apoio</a></div>
+   </div>
+  </section>
+ </div>
+</div>
+
+<section class="faixa" id="links" aria-labelledby="t-links">
+ <img class="enfeite" src="/assets/marca/elemento-mancha-a-laranja.svg" alt="" style="width:min(44vw,520px);right:-12vw;top:-14vw" />
+ <img class="enfeite" src="/assets/marca/elemento-grade-bolinhas-clara.svg" alt="" style="width:130px;right:6%;bottom:24px;opacity:.7" />
+ <img class="enfeite" src="/assets/marca/elemento-sinais-geometricos.svg" alt="" style="width:260px;right:24%;top:10px;opacity:.8" />
+ <div class="dentro">
+  <div class="personagem"><img src="/assets/marca/personagem-corpo.webp" width="560" height="670" alt="" /></div>
+  <div class="texto">
+   <div class="avatar"><img src="/assets/marca/avatar.webp" width="240" height="240" alt="" /></div>
+   <h2 id="t-links">Links</h2>
+   <div class="botoes">
+    <a class="btn btn-claro" href="https://walterfr.github.io/">Site pessoal</a>
+    <a class="btn btn-secundario" href="https://www.instagram.com/prof.walterfr/">Instagram @prof.walterfr</a>
+   </div>
+  </div>
+ </div>
+</section>
 </main>
-<footer>Walter Ferreira Rebouças • Fortaleza, Ceará</footer>
+
+<footer class="rodape">
+ <div class="dentro">
+  <img class="assinatura" src="/assets/marca/logo-assinatura-horizontal-fundo-escuro.svg" width="464" height="96" alt="Professor Walter Rebouças" />
+  <span class="pilula">História <span aria-hidden="true">•</span> Educação <span aria-hidden="true">•</span> Saberes</span>
+  <p>Walter Ferreira Rebouças • Fortaleza, Ceará</p>
+ </div>
+</footer>
 </body>
 </html>
