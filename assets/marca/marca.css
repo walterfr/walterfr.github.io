@@ -27,7 +27,7 @@
 *{box-sizing:border-box}
 html{scroll-padding-top:16px}
 body{margin:0;background:var(--papel);color:var(--tinta);font:17px/1.6 var(--fonte-texto);overflow-x:clip}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 h1,h2,h3{font-family:var(--fonte-titulo);line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
 a{color:var(--vermelho-saberes)}
 :focus-visible{outline:3px solid var(--azul-memoria);outline-offset:3px}
