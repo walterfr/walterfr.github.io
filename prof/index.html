@@ -28,6 +28,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&family=Caveat:wght@700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/assets/marca/marca.css" />
+<link rel="stylesheet" href="/assets/marca/blog-recentes.css" />
+<script src="/assets/marca/blog-recentes.js" defer></script>
 <style>
 /* cabeçalho em papel claro */
 .topo{padding:14px max(5vw,16px);background:var(--papel)}
@@ -185,6 +187,17 @@
   </section>
  </div>
 </div>
+
+<section class="do-blog" id="blog" aria-labelledby="t-blog" style="padding-top:8px" hidden>
+ <img class="enfeite" src="/assets/marca/elemento-grade-bolinhas.svg" alt="" style="width:100px;left:-24px;bottom:24px;opacity:.45" />
+ <div class="dentro">
+  <div class="topo-secao">
+   <h2 id="t-blog"><img src="/assets/marca/icone-dicas.svg" alt="" />Novidades do Caderno do Prof.</h2>
+   <a class="btn btn-contorno" href="https://blog.walterfr.com.br/">Ver o blog</a>
+  </div>
+  <ul class="posts" data-feed="https://blog.walterfr.com.br/feeds/posts/default"></ul>
+ </div>
+</section>
 
 <section class="faixa" id="links" aria-labelledby="t-links">
  <img class="enfeite" src="/assets/marca/elemento-mancha-a-laranja.svg" alt="" style="width:min(44vw,520px);right:-12vw;top:-14vw" />

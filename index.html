@@ -28,6 +28,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,800;1,6..12,400&family=Caveat:wght@700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/assets/marca/marca.css" />
+<link rel="stylesheet" href="/assets/marca/blog-recentes.css" />
+<script src="/assets/marca/blog-recentes.js" defer></script>
 <style>
 .topo{padding:14px max(5vw,16px);background:var(--papel)}
 .topo .dentro{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap}
@@ -79,31 +81,6 @@
 .faixa .personagem img{width:100%;max-width:280px;margin:0 auto}
 .faixa .texto{align-self:center;padding:48px 0;position:relative;z-index:1}
 .faixa h2{font-size:clamp(32px,4.2vw,48px);font-weight:800;color:#fff;margin-bottom:18px}
-
-/* últimas do blog (preenchidas pelo feed do Blogger) */
-.do-blog[hidden]{display:none}
-.do-blog .topo-secao{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;margin-bottom:22px}
-.do-blog h2{margin:0}
-.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;list-style:none;margin:0;padding:0;position:relative;z-index:1}
-.post{background:#fff;border:1px solid #f0dcc0;border-top:8px solid var(--cor,var(--vermelho-saberes));border-radius:var(--raio);overflow:hidden;display:flex;flex-direction:column}
-.post:nth-child(2){--cor:var(--azul-acervo)}
-.post:nth-child(3){--cor:var(--laranja-moletom)}
-.post .foto{display:block;aspect-ratio:16/9;width:100%;object-fit:cover;background:var(--pergaminho)}
-.post .corpo{padding:20px 24px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
-.post time{font:700 24px/1 var(--fonte-nota);color:#8f1d0a}
-.post h3{font-size:22px;font-weight:800;line-height:1.15}
-.post h3 a{color:var(--tinta);text-decoration:none}
-.post h3 a:hover{text-decoration:underline}
-.post p{margin:0;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
-.post .ler{margin-top:auto;padding-top:6px;font:700 15px var(--fonte-titulo);color:#8f1d0a;text-decoration:none}
-.post .ler:hover{text-decoration:underline}
-.posts.um{grid-template-columns:minmax(0,1fr)}
-.posts.um .post{flex-direction:row}
-.posts.um .post .corpo{padding:26px 30px}
-.posts.um .post .foto{width:38%;aspect-ratio:auto;flex:none}
-@media(max-width:600px){.posts.um .post{flex-direction:column}.posts.um .post .foto{width:100%;aspect-ratio:16/9}}
-.posts.dois{grid-template-columns:repeat(2,minmax(0,1fr))}
-@media(max-width:860px){.posts,.posts.dois{grid-template-columns:1fr}}
 
 @media(max-width:860px){
   .sobre .dentro{grid-template-columns:1fr}
@@ -276,37 +253,5 @@
   <p>Walter Ferreira Rebouças • Fortaleza, Ceará</p>
  </div>
 </footer>
-<script>
-/* mostra as 3 postagens mais novas do blog; se o blog não responder, a seção fica escondida */
-(function(){
- var lista=document.querySelector('.posts'),secao=document.getElementById('blog');
- if(!lista)return;
- var BLOG='https://blog.walterfr.com.br/',cb='postsCaderno'+Date.now();
- function el(t,c,txt){var e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e}
- function link(entry){var l=(entry.link||[]).filter(function(x){return x.rel==='alternate'})[0];return l&&l.href.indexOf(BLOG)===0?l.href:null}
- function resumo(html){var d=new DOMParser().parseFromString((html||'').replace(/<(br|\/p|\/div|\/li|\/h[1-6]|\/blockquote)\b[^>]*>/gi,' $&'),'text/html');var t=(d.body.textContent||'').replace(/\s+/g,' ').trim();return t.length>220?t.slice(0,t.lastIndexOf(' ',220))+'…':t}
- function foto(entry,html){var u=entry.media$thumbnail&&entry.media$thumbnail.url;if(!u){var d=new DOMParser().parseFromString(html||'','text/html'),i=d.querySelector('img[src]');u=i&&i.getAttribute('src')}
-  if(!u||!/^https:\/\//.test(u))return null;return u.replace(/\/s72-c\//,'/w640-h360-c/').replace(/=s72-c$/,'=w640-h360-c')}
- window[cb]=function(dados){
-  try{
-   var itens=(dados.feed&&dados.feed.entry)||[],n=0;
-   itens.slice(0,3).forEach(function(e){
-    var href=link(e);if(!href)return;
-    var html=(e.content||e.summary||{}).$t,li=el('li','post'),c=el('div','corpo');
-    var img=foto(e,html);if(img){var im=el('img','foto');im.src=img;im.alt='';im.loading='lazy';li.appendChild(im)}
-    var data=new Date(e.published.$t),t=el('time',null,data.toLocaleDateString('pt-BR',{day:'numeric',month:'long',year:'numeric',timeZone:'America/Fortaleza'}));t.dateTime=e.published.$t;
-    var h=el('h3'),a=el('a',null,e.title.$t);a.href=href;h.appendChild(a);
-    var ler=el('a','ler','Ler no blog →');ler.href=href;ler.setAttribute('aria-label','Ler '+e.title.$t+' no blog');
-    c.appendChild(t);c.appendChild(h);var r=resumo(html);if(r)c.appendChild(el('p',null,r));c.appendChild(ler);li.appendChild(c);lista.appendChild(li);n++;
-   });
-   if(n){lista.classList.add(['','um','dois','tres'][n]);secao.hidden=false}
-  }catch(err){}
-  delete window[cb];
- };
- var s=document.createElement('script');
- s.src=lista.dataset.feed+'?alt=json-in-script&max-results=3&callback='+cb;s.async=true;
- document.body.appendChild(s);
-})();
-</script>
 </body>
 </html>
