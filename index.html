@@ -45,7 +45,8 @@
 .sobre .lado .nota{font-size:28px;margin-top:6px}
 
 .projetos{background:#fff}
-.cartoes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;position:relative;z-index:1}
+.cartoes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;position:relative;z-index:1}
+@media(max-width:1100px){.cartoes{grid-template-columns:repeat(2,minmax(0,1fr))}.cartao.blog{grid-column:1/-1}}
 .cartao{background:#fff;border:1px solid #f0dcc0;border-radius:var(--raio);overflow:hidden;display:flex;flex-direction:column}
 .cartao .alto{height:120px;position:relative;overflow:hidden}
 .cartao .alto .icone{position:absolute;left:24px;top:30px;width:60px;height:60px;background:#fff;border-radius:18px;padding:9px}
@@ -170,6 +171,18 @@
      <h3>Código aberto</h3>
      <p>Ferramentas e experimentos para educação e leitura acadêmica no meu GitHub.</p>
      <div class="botoes"><a class="btn btn-contorno" href="https://github.com/walterfr">Ver repositórios</a></div>
+    </div>
+   </article>
+   <article class="cartao blog">
+    <div class="alto" style="background:var(--pergaminho)">
+     <img class="enfeite" src="/assets/marca/elemento-mancha-c-azul.svg" alt="" style="width:200px;right:-40px;top:-70px" />
+     <img class="enfeite" src="/assets/marca/elemento-bolinhas-com-linha-e-pontos.svg" alt="" style="width:150px;right:150px;top:22px" />
+     <img class="icone" src="/assets/marca/icone-dicas.svg" alt="" />
+    </div>
+    <div class="corpo">
+     <h3>Caderno do Prof.</h3>
+     <p>Meu blog, em blog.walterfr.com.br.</p>
+     <div class="botoes"><a class="btn btn-secundario" href="https://blog.walterfr.com.br/">Ler o blog</a></div>
     </div>
    </article>
   </div>
