@@ -29,6 +29,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,800;1,6..12,400&family=Caveat:wght@700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/assets/marca/marca.css" />
 <style>
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-x:hidden;overflow-x:clip}
+main,section,.dentro,.obra,.conjunto,.bloco,.destaque,.temas{min-width:0}
+.obra p,.conjunto p,.conjunto li,.bloco li,.destaque p,.capa h1,.secao h2{overflow-wrap:anywhere}
 .topo{padding:14px max(5vw,16px);background:var(--papel)}
 .topo .dentro{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap}
 .topo .marca{margin-right:auto;display:block}
@@ -108,8 +112,11 @@
 }
 @media(max-width:700px){
   .topo .marca img{width:190px}
-  .topo nav{width:100%;margin-left:-10px;gap:0}
-  .topo nav a{padding:9px 7px;font-size:13px}
+  .topo nav{width:calc(100% + 20px);margin:0 -10px;gap:0;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .topo nav::-webkit-scrollbar{display:none}
+  .topo nav a{padding:9px 7px;font-size:13px;white-space:nowrap;flex:none}
+  .secao h2{font-size:clamp(26px,7.4vw,34px);gap:10px}
+  .secao h2 img{width:40px;height:40px}
   .capa .dentro{grid-template-columns:1fr;gap:0}
   .capa .texto{padding:36px 0 8px}
   .capa .personagem img{max-width:220px;margin:0 auto}
