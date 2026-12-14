@@ -1,0 +1,32 @@
+{
+  "id": "https://walterfr.com.br/",
+  "name": "Professor Walter Rebouças — História, Educação, Saberes",
+  "short_name": "Prof. Walter",
+  "description": "Historiador, professor efetivo de História na SEDUC-CE, mestrando no PPGHCE/UECE. Ensino de História, Educação Patrimonial, História Oral e tecnologias na educação.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF5E3",
+  "theme_color": "#FDBE45",
+  "categories": [
+    "education",
+    "reference"
+  ],
+  "icons": [
+    {
+      "src": "/assets/marca/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/marca/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
