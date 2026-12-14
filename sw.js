@@ -1,6 +1,6 @@
 /* Service worker do site walterfr.com.br — cache das páginas e dos arquivos da marca, com fallback offline para a página inicial. */
 // Ao mudar a lista CORE ou este arquivo, troque o número da versão.
-const CACHE = 'walterfr-v2';
+const CACHE = 'walterfr-v3';
 const CORE = [
   '/',
   '/index.html',
@@ -10,6 +10,8 @@ const CORE = [
   '/prof/index.html',
   '/producao/',
   '/producao/index.html',
+  '/apoie/',
+  '/apoie/index.html',
   '/404.html',
   '/manifest.webmanifest',
   '/assets/marca/marca.css',
@@ -19,6 +21,7 @@ const CORE = [
   '/assets/marca/icone-512.png',
   '/assets/marca/icone-maskable-512.png',
   '/assets/marca/previa-compartilhamento.jpg',
+  '/assets/marca/pix-qr.png',
   '/assets/marca/logo-assinatura-horizontal-fundo-escuro.svg'
 ];
 
