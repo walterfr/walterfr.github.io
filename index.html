@@ -70,6 +70,27 @@
 .sobre .lado{position:sticky;top:20px}
 .sobre .lado .nota{font-size:28px;margin-top:6px}
 
+.credenciais{background:var(--pergaminho)}
+.lista-cred{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;position:relative;z-index:1}
+.cred{position:relative;background:#fff;border-radius:var(--raio);padding:20px 20px 22px;display:flex;flex-direction:column;gap:14px}
+.cred img{width:100%;height:150px;object-fit:contain}
+.cred h3{font-size:18px;font-weight:700;line-height:1.2;letter-spacing:-.01em}
+.cred p{margin:6px 0 0;font-size:15px;line-height:1.45}
+.cred .texto{display:flex;flex-direction:column;flex:1}
+.cred a{margin-top:auto;padding-top:12px;font:700 15px/1.3 var(--fonte-titulo)}
+.cred a::after{content:"";position:absolute;inset:0;border-radius:var(--raio)}
+.cred:hover a{color:var(--vermelho-tinta)}
+.cred:focus-within{outline:3px solid var(--azul-acervo);outline-offset:3px}
+.cred a:focus-visible{outline:none}
+@media(max-width:1000px){.lista-cred{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){
+  .lista-cred{grid-template-columns:1fr;gap:12px}
+  .cred{display:grid;grid-template-columns:112px minmax(0,1fr);gap:16px;align-items:center;padding:16px}
+  .cred img{height:112px}
+  .cred h3{font-size:17px}
+}
+@media(max-width:360px){.cred{grid-template-columns:88px minmax(0,1fr);gap:14px;padding:14px}.cred img{height:88px}.cred a{font-size:14px}}
+
 .projetos{background:#fff}
 .cartoes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;position:relative;z-index:1}
 @media(max-width:1100px){.cartoes{grid-template-columns:repeat(2,minmax(0,1fr))}.cartao.blog{grid-column:1/-1}}
@@ -291,6 +312,47 @@
    <p>Licenciado em História (2016), com especializações em Ciências Humanas e Sociais Aplicadas, Gestão Escolar e Educacional, Tutoria em Educação a Distância e Direitos Humanos. Atuo no ensino desde 2007 e pesquiso Ensino de História, Educação Patrimonial, História Oral, Espacialidades e tecnologias digitais (realidade virtual, realidade aumentada e inteligência artificial) na educação básica e na formação de professores.</p>
    <p>Em 2025, conquistei o 1º lugar estadual no 3º Prêmio Educador Transformador e, em 2026, fui finalista nacional. Sou editor adjunto da revista <em>História e Culturas</em> e parecerista de periódicos da área.</p>
   </div>
+ </div>
+</section>
+
+<section class="secao credenciais" id="certificacoes" aria-labelledby="t-certificacoes">
+ <img loading="lazy" decoding="async" class="enfeite" src="/assets/marca/elemento-grade-bolinhas-clara.svg" alt="" style="width:120px;right:-18px;top:26px;opacity:.7" />
+ <div class="dentro">
+  <h2 id="t-certificacoes"><img loading="lazy" decoding="async" src="/assets/marca/icone-formacao.svg" alt="" />Prêmios e certificações</h2>
+  <ul class="lista-cred">
+   <li class="cred">
+    <img loading="lazy" decoding="async" src="/assets/certificacoes/selo-premio-educador-transformador-2025.webp" width="560" height="560" alt="Selo do Prêmio Educador Transformador, etapa estadual, educador vencedor, edição 2025" />
+    <div class="texto">
+     <h3>Prêmio Educador Transformador</h3>
+     <p>1º lugar no Ceará em Inovação Pedagógica e Metodologias Ativas, 2025</p>
+     <a href="https://conteudo.significare.org.br/selecionados-3a-ed-premio-educador-transformador" aria-label="Ver resultado: Prêmio Educador Transformador">Ver resultado<span aria-hidden="true"> →</span></a>
+    </div>
+   </li>
+   <li class="cred">
+    <img loading="lazy" decoding="async" src="/assets/certificacoes/badge-gemini-educador.webp" width="640" height="460" alt="Badge Gemini Certified Educator" />
+    <div class="texto">
+     <h3>Educador Certificado do Gemini</h3>
+     <p>Google for Education, educação básica. Válido de 2026 a 2029</p>
+     <a href="https://edu.google.accredible.com/fe3ee3b3-79b5-48dc-b6ff-9f06caed0031" aria-label="Ver credencial: Educador Certificado do Gemini">Ver credencial<span aria-hidden="true"> →</span></a>
+    </div>
+   </li>
+   <li class="cred">
+    <img loading="lazy" decoding="async" src="/assets/certificacoes/badge-gemini-docente.webp" width="640" height="460" alt="Badge Gemini Certified Faculty" />
+    <div class="texto">
+     <h3>Docente com Certificação do Gemini</h3>
+     <p>Google for Education, ensino superior. Válido de 2026 a 2029</p>
+     <a href="https://edu.google.accredible.com/45f478fd-d02a-4f6d-81bc-b666dbb8c151" aria-label="Ver credencial: Docente com Certificação do Gemini">Ver credencial<span aria-hidden="true"> →</span></a>
+    </div>
+   </li>
+   <li class="cred">
+    <img loading="lazy" decoding="async" src="/assets/certificacoes/badge-claude-code-101.webp" width="720" height="491" alt="Badge de conclusão do curso Claude Code 101, da Claude Academy" />
+    <div class="texto">
+     <h3>Claude Code 101</h3>
+     <p>Curso concluído na Claude Academy, da Anthropic, em 2026</p>
+     <a href="https://academy.claude.com/verify/4cab830e37edb6d4b7a8e3cbe8b392c1" aria-label="Ver comprovante: Claude Code 101">Ver comprovante<span aria-hidden="true"> →</span></a>
+    </div>
+   </li>
+  </ul>
  </div>
 </section>
 
