@@ -58,6 +58,22 @@
 .capa .personagem img{width:100%;max-width:430px;margin-right:auto;filter:drop-shadow(0 14px 0 rgba(170,45,15,.25))}
 .capa .nota{margin:0;font-size:34px;transform:rotate(-4deg);transform-origin:left}
 
+/* chamada do jogo Angico */
+.jogo{position:relative;padding:clamp(36px,5vw,60px) max(5vw,16px) 0}
+.jogo .quadro{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);background:var(--tinta);color:#fff;border-radius:var(--raio);overflow:hidden;box-shadow:0 10px 0 rgba(172,42,22,.28)}
+.jogo .arte{display:block;min-height:100%}
+.jogo .arte img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.jogo .texto{padding:clamp(26px,3.4vw,44px);display:flex;flex-direction:column;justify-content:center;gap:14px}
+.jogo .nota{margin:0;color:var(--amarelo-sol);font-size:32px;transform:rotate(-2deg);transform-origin:left}
+.jogo h2{font-size:clamp(28px,3.6vw,44px);font-weight:800;color:#fff}
+.jogo p{margin:0}
+.jogo .descricao{font-size:18px;max-width:52ch}
+.jogo .btn-sol{background:var(--amarelo-sol);color:var(--tinta)}
+.jogo .btn-sol:hover{background:var(--ambar)}
+.jogo .btn-vazado{border-color:#fff;color:#fff}
+.jogo .btn-vazado:hover{background:rgba(255,255,255,.14)}
+.jogo .aviso{font-size:15px;color:#f3e2c9}
+
 /* seções */
 .secoes{position:relative;overflow:hidden;padding:clamp(48px,6vw,80px) max(5vw,16px)}
 .secoes .rabisco{width:210px;right:max(5vw,16px);bottom:6px;opacity:.9}
@@ -84,6 +100,8 @@
 
 @media(max-width:820px){
   .cartoes{grid-template-columns:1fr}
+  .jogo .quadro{grid-template-columns:1fr}
+  .jogo .arte img{height:auto;aspect-ratio:16/11}
 }
 @media(max-width:700px){
   .topo .marca img{width:190px}
@@ -204,6 +222,22 @@
    </div>
   </div>
   <div class="personagem"><img fetchpriority="high" src="/assets/marca/personagem-espelhado.webp" width="760" height="909" alt="Caricatura do professor Walter Rebouças, de óculos e moletom laranja, segurando livros e apontando para cima" /></div>
+ </div>
+</section>
+
+<section class="jogo" id="jogo" aria-labelledby="t-jogo">
+ <div class="dentro quadro">
+  <a class="arte" href="https://walterfr.itch.io/angico" tabindex="-1" aria-hidden="true"><img decoding="async" src="/assets/angico/angico-capa-840.webp" width="840" height="667" alt="" /></a>
+  <div class="texto">
+   <p class="nota">jogo novo!</p>
+   <h2 id="t-jogo">Angico: Um Cordel de Cangaço</h2>
+   <p class="descricao">Um jogo de luta no sertão dos anos 1930, contado por um cordelista que confessa os próprios exageros. A demo é grátis e traz a primeira fase inteira.</p>
+   <div class="botoes">
+    <a class="btn btn-sol" href="https://walterfr.itch.io/angico#demo">Baixar a demo grátis</a>
+    <a class="btn btn-vazado" href="https://walterfr.itch.io/angico">Ver o jogo na loja</a>
+   </div>
+   <p class="aviso">Para Windows, no itch.io. Jogo completo: US$ 4,99. Contém violência estilizada, sem sangue.</p>
+  </div>
  </div>
 </section>
 
